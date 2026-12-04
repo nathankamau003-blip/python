@@ -6,7 +6,7 @@ class motorcycle:
         print("The motorcycle is riding")
 class bicycle:
     def move(self):
-        print("The bicycle is riding")
+        print("The bicycle is peddaling")
 vehicles= [car(), motorcycle(), bicycle()]
 for vehicle in vehicles:
     vehicle.move()
